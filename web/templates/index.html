@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}O hře{% endblock %}
+{% block content %}
+
+<h2>O hře</h2>
+<p>
+    ASTRO STRIKE je jednoduchá vesmírná střílečka ve stylu Space Invaders. Ovládáš loď
+    a sestřeluješ formaci nepřátel, která se pohybuje do stran a postupně klesá. Každá další vlna je rychlejší.
+</p>
+<p>
+    Hra je napsaná v Pythonu s knihovnou Pygame. Výsledky a odznaky se ukládají do databáze MySQL
+    a zobrazují se tady na webu na stránce <a href="{{ url_for('vysledky') }}">Výsledky</a>.
+    Grafika a zvuky: <a href="https://kenney.nl">Kenney</a> – Space Shooter Redux (licence CC0),
+    pozadí: <a href="https://www.magnific.com/cz/vektory-zdarma/realisticke-pozadi-galaxie_14351302.htm">Freepik</a>,
+    font <a href="https://fonts.google.com/specimen/Press+Start+2P">Press Start 2P</a> (licence SIL OFL).
+</p>
+
+<h2>Ukázky ze hry</h2>
+<p><img src="{{ url_for('static', filename='img/menu.png') }}" alt="Hlavní menu" width="420">
+   <img src="{{ url_for('static', filename='img/hra.png') }}" alt="Hraní" width="420"></p>
+<p><img src="{{ url_for('static', filename='img/konec.png') }}" alt="Konec hry" width="420"></p>
+
+<h2>Jak začít</h2>
+<ol>
+    <li>Zaregistruj se na stránce <a href="{{ url_for('registrace') }}">Registrace</a>.</li>
+    <li>Ve složce projektu připrav prostředí: <code>python -m venv venv</code>, <code>venv\Scripts\activate</code>, <code>python -m pip install -r requirements.txt</code></li>
+    <li>Spusť hru: <code>cd game</code> a <code>python main.py</code></li>
+    <li>Ve hře se přihlas stejnou přezdívkou a heslem jako na webu.</li>
+</ol>
+
+{% endblock %}

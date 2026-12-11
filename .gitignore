@@ -1,3 +1,4 @@
-skore.json
-.venv/
+venv/
 __pycache__/
+*.pyc
+game/lokalni_skore.json

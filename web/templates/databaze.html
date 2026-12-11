@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Databáze{% endblock %}
+{% block content %}
+
+<h2>Databáze</h2>
+<p>Hra i web používají společnou databázi MySQL <code>astro_strike</code>.</p>
+
+<h3>ER diagram</h3>
+<p><a href="{{ url_for('static', filename='img/er_diagram.svg') }}"><img src="{{ url_for('static', filename='img/er_diagram.svg') }}" alt="ER diagram databáze astro_strike"></a></p>
+
+<h3>Tabulky</h3>
+<table>
+    <tr><th>Tabulka</th><th>Obsah</th><th>Vztah</th></tr>
+    <tr><td>hraci</td><td>účty hráčů</td><td>1 : N k tabulce hry</td></tr>
+    <tr><td>hry</td><td>dohrané hry (skóre, vlna, čas, sestřeleno)</td><td>patří jednomu hráči</td></tr>
+    <tr><td>odznaky</td><td>seznam odznaků</td><td>M : N s hráči</td></tr>
+    <tr><td>hraci_odznaky</td><td>kdo jaký odznak získal a kdy</td><td>vazební tabulka</td></tr>
+</table>
+
+{% endblock %}

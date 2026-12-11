@@ -1,0 +1,9 @@
+Pozadi hry (pozadi.jpg)
+
+Obrazek: Realisticke pozadi galaxie
+Autor:    Freepik
+Zdroj:    https://www.magnific.com/cz/vektory-zdarma/realisticke-pozadi-galaxie_14351302.htm
+Licence:  bezplatna licence Freepik / Magnific - pouziti v projektu je povolene s uvedenim autora,
+          samotny obrazek se nesmi dal sirit jako samostatny soubor ke stazeni.
+
+Upraveno: orezano na pomer 4:3, zmenseno na 800 x 600 px a ztmaveno, aby byly videt lode a strely.

@@ -1,0 +1,5 @@
+{
+    // at VS Code pouziva Python z venv (tam mam pygame-ce, mysql-connector a flask)
+    "python.defaultInterpreterPath": "${workspaceFolder}\\venv\\Scripts\\python.exe",
+    "python.terminal.activateEnvironment": true
+}

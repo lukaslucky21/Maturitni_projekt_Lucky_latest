@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 580" width="1150" height="580" font-family="Arial, sans-serif" font-size="17">
+<rect width="1150" height="580" fill="#ffffff"/>
+<line x1="140" y1="300" x2="340" y2="300" stroke="#222" stroke-width="1.5"/>
+<line x1="340" y1="300" x2="545" y2="300" stroke="#222" stroke-width="1.5"/>
+<line x1="545" y1="300" x2="750" y2="300" stroke="#222" stroke-width="1.5"/>
+<line x1="750" y1="300" x2="955" y2="300" stroke="#222" stroke-width="1.5"/>
+<line x1="140" y1="300" x2="85" y2="160" stroke="#222" stroke-width="1.5"/>
+<line x1="140" y1="300" x2="150" y2="90" stroke="#222" stroke-width="1.5"/>
+<line x1="140" y1="300" x2="270" y2="165" stroke="#222" stroke-width="1.5"/>
+<line x1="140" y1="300" x2="140" y2="440" stroke="#222" stroke-width="1.5"/>
+<line x1="340" y1="300" x2="330" y2="450" stroke="#222" stroke-width="1.5"/>
+<line x1="545" y1="300" x2="430" y2="165" stroke="#222" stroke-width="1.5"/>
+<line x1="545" y1="300" x2="545" y2="90" stroke="#222" stroke-width="1.5"/>
+<line x1="545" y1="300" x2="665" y2="165" stroke="#222" stroke-width="1.5"/>
+<line x1="545" y1="300" x2="470" y2="530" stroke="#222" stroke-width="1.5"/>
+<line x1="545" y1="300" x2="620" y2="450" stroke="#222" stroke-width="1.5"/>
+<line x1="955" y1="300" x2="850" y2="165" stroke="#222" stroke-width="1.5"/>
+<line x1="955" y1="300" x2="935" y2="90" stroke="#222" stroke-width="1.5"/>
+<line x1="955" y1="300" x2="1040" y2="150" stroke="#222" stroke-width="1.5"/>
+<line x1="955" y1="300" x2="1075" y2="225" stroke="#222" stroke-width="1.5"/>
+<line x1="955" y1="300" x2="845" y2="450" stroke="#222" stroke-width="1.5"/>
+<line x1="955" y1="300" x2="1055" y2="440" stroke="#222" stroke-width="1.5"/>
+<text x="240" y="292" text-anchor="middle" font-weight="bold">M</text>
+<text x="442" y="292" text-anchor="middle" font-weight="bold">N</text>
+<text x="647" y="292" text-anchor="middle" font-weight="bold">1</text>
+<text x="852" y="292" text-anchor="middle" font-weight="bold">N</text>
+<rect x="70" y="270" width="140" height="60" fill="#dae8fc" stroke="#6c8ebf" stroke-width="2"/>
+<text x="140" y="306" text-anchor="middle" font-weight="bold">ODZNAKY</text>
+<polygon points="340,262 400,300 340,338 280,300" fill="#f8cecc" stroke="#b85450" stroke-width="2"/>
+<text x="340" y="306" text-anchor="middle">získal</text>
+<rect x="475" y="270" width="140" height="60" fill="#dae8fc" stroke="#6c8ebf" stroke-width="2"/>
+<text x="545" y="306" text-anchor="middle" font-weight="bold">HRÁČI</text>
+<polygon points="750,262 810,300 750,338 690,300" fill="#f8cecc" stroke="#b85450" stroke-width="2"/>
+<text x="750" y="306" text-anchor="middle">odehrál</text>
+<rect x="885" y="270" width="140" height="60" fill="#dae8fc" stroke="#6c8ebf" stroke-width="2"/>
+<text x="955" y="306" text-anchor="middle" font-weight="bold">HRY</text>
+<ellipse cx="85" cy="160" rx="62" ry="20" fill="#fff2cc" stroke="#d6b656" stroke-width="2"/>
+<text x="85" y="166" text-anchor="middle" text-decoration="underline">id_odznaku</text>
+<ellipse cx="150" cy="90" rx="55" ry="20" fill="#fff2cc" stroke="#d6b656" stroke-width="2"/>
+<text x="150" y="96" text-anchor="middle">kod</text>
+<ellipse cx="270" cy="165" rx="55" ry="20" fill="#fff2cc" stroke="#d6b656" stroke-width="2"/>
+<text x="270" y="171" text-anchor="middle">nazev</text>
+<ellipse cx="140" cy="440" rx="55" ry="20" fill="#fff2cc" stroke="#d6b656" stroke-width="2"/>
+<text x="140" y="446" text-anchor="middle">popis</text>
+<ellipse cx="330" cy="450" rx="77" ry="20" fill="#fff2cc" stroke="#d6b656" stroke-width="2"/>
+<text x="330" y="456" text-anchor="middle">datum_ziskani</text>
+<ellipse cx="430" cy="165" rx="55" ry="20" fill="#fff2cc" stroke="#d6b656" stroke-width="2"/>
+<text x="430" y="171" text-anchor="middle" text-decoration="underline">id_hrace</text>
+<ellipse cx="545" cy="90" rx="57" ry="20" fill="#fff2cc" stroke="#d6b656" stroke-width="2"/>
+<text x="545" y="96" text-anchor="middle">prezdivka</text>
+<ellipse cx="665" cy="165" rx="55" ry="20" fill="#fff2cc" stroke="#d6b656" stroke-width="2"/>
+<text x="665" y="171" text-anchor="middle">email</text>
+<ellipse cx="470" cy="530" rx="62" ry="20" fill="#fff2cc" stroke="#d6b656" stroke-width="2"/>
+<text x="470" y="536" text-anchor="middle">heslo_hash</text>
+<ellipse cx="620" cy="450" rx="92" ry="20" fill="#fff2cc" stroke="#d6b656" stroke-width="2"/>
+<text x="620" y="456" text-anchor="middle">datum_registrace</text>
+<ellipse cx="850" cy="165" rx="55" ry="20" fill="#fff2cc" stroke="#d6b656" stroke-width="2"/>
+<text x="850" y="171" text-anchor="middle" text-decoration="underline">id_hry</text>
+<ellipse cx="935" cy="90" rx="55" ry="20" fill="#fff2cc" stroke="#d6b656" stroke-width="2"/>
+<text x="935" y="96" text-anchor="middle">skore</text>
+<ellipse cx="1040" cy="150" rx="55" ry="20" fill="#fff2cc" stroke="#d6b656" stroke-width="2"/>
+<text x="1040" y="156" text-anchor="middle">vlna</text>
+<ellipse cx="1075" cy="225" rx="55" ry="20" fill="#fff2cc" stroke="#d6b656" stroke-width="2"/>
+<text x="1075" y="231" text-anchor="middle">cas_s</text>
+<ellipse cx="845" cy="450" rx="55" ry="20" fill="#fff2cc" stroke="#d6b656" stroke-width="2"/>
+<text x="845" y="456" text-anchor="middle">zniceno</text>
+<ellipse cx="1055" cy="440" rx="55" ry="20" fill="#fff2cc" stroke="#d6b656" stroke-width="2"/>
+<text x="1055" y="446" text-anchor="middle">datum</text>
+</svg>

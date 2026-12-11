@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Přihlášení{% endblock %}
+{% block content %}
+
+<h2>Přihlášení</h2>
+
+{% if chyba %}
+    <p class="chyba">{{ chyba }}</p>
+{% endif %}
+
+<form method="post">
+    <p><label for="prezdivka">Přezdívka:</label>
+        <input type="text" id="prezdivka" name="prezdivka" value="{{ prezdivka }}" required></p>
+    <p><label for="heslo">Heslo:</label>
+        <input type="password" id="heslo" name="heslo" required></p>
+    <p><button type="submit">Přihlásit</button></p>
+</form>
+<p>Nemáš účet? <a href="{{ url_for('registrace') }}">Zaregistruj se.</a></p>
+
+{% endblock %}

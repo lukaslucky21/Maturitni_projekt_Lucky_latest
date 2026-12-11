@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}Pravidla{% endblock %}
+{% block content %}
+
+<h2>Pravidla</h2>
+<ul>
+    <li>Máš 3 životy. Každý zásah nepřátelskou střelou ti jeden ubere.</li>
+    <li>Nepřátelé letí ve formaci do strany. U okraje se otočí, klesnou níž a zrychlí.</li>
+    <li>Když sestřelíš celou formaci, přiletí další vlna, která je rychlejší a víc střílí.</li>
+    <li>Hra končí, když přijdeš o všechny životy, nebo když formace doletí až k tobě.</li>
+</ul>
+
+<h2>Ovládání</h2>
+<table>
+    <tr><th>Klávesa</th><th>Akce</th></tr>
+    <tr><td>šipky vlevo / vpravo nebo A / D</td><td>pohyb lodi</td></tr>
+    <tr><td>mezerník (držet)</td><td>střelba</td></tr>
+    <tr><td>Esc</td><td>ukončit hru a vrátit se do menu</td></tr>
+    <tr><td>šipky nahoru / dolů, Enter</td><td>výběr v menu</td></tr>
+</table>
+
+<h2>Body</h2>
+<table>
+    <tr><th>Řada nepřátel</th><th>Body</th></tr>
+    <tr><td>horní řada</td><td>30</td></tr>
+    <tr><td>2. a 3. řada</td><td>20</td></tr>
+    <tr><td>spodní řada</td><td>10</td></tr>
+</table>
+
+<h2>Odznaky</h2>
+<table>
+    <tr><th>Odznak</th><th>Jak ho získat</th></tr>
+    <tr><td>První krev</td><td>sestřel prvního nepřítele</td></tr>
+    <tr><td>Přeživší</td><td>dojdi do 3. vlny</td></tr>
+    <tr><td>Lovec</td><td>sestřel 50 nepřátel v jedné hře</td></tr>
+    <tr><td>Eso</td><td>získej 2000 bodů v jedné hře</td></tr>
+    <tr><td>Veterán</td><td>vydrž ve hře 5 minut</td></tr>
+</table>
+<p>Odznaky se ukládají jen přihlášeným hráčům.</p>
+
+{% endblock %}

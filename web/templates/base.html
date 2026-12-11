@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}{% endblock %} - ASTRO STRIKE</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<header>
+    <h1>ASTRO STRIKE</h1>
+</header>
+<nav>
+    <a href="{{ url_for('index') }}" {% if stranka == 'index' %}class="aktivni"{% endif %}>O hře</a>
+    <a href="{{ url_for('pravidla') }}" {% if stranka == 'pravidla' %}class="aktivni"{% endif %}>Pravidla</a>
+    <a href="{{ url_for('vysledky') }}" {% if stranka == 'vysledky' %}class="aktivni"{% endif %}>Výsledky</a>
+    <a href="{{ url_for('databaze') }}" {% if stranka == 'databaze' %}class="aktivni"{% endif %}>Databáze</a>
+    <a href="{{ url_for('diagramy') }}" {% if stranka == 'diagramy' %}class="aktivni"{% endif %}>Diagramy</a>
+    <a href="{{ url_for('autor') }}" {% if stranka == 'autor' %}class="aktivni"{% endif %}>Autor</a>
+    {% if session.get('prezdivka') %}
+        <a href="{{ url_for('profil') }}" {% if stranka == 'profil' %}class="aktivni"{% endif %}>Profil ({{ session.get('prezdivka') }})</a>
+        <a href="{{ url_for('odhlaseni') }}">Odhlásit</a>
+    {% else %}
+        <a href="{{ url_for('prihlaseni') }}" {% if stranka == 'prihlaseni' %}class="aktivni"{% endif %}>Přihlášení</a>
+        <a href="{{ url_for('registrace') }}" {% if stranka == 'registrace' %}class="aktivni"{% endif %}>Registrace</a>
+    {% endif %}
+</nav>
+<main>
+{% block content %}{% endblock %}
+</main>
+<footer>
+    Lukáš Lucký, Projekt 4, 2026
+</footer>
+</body>
+</html>

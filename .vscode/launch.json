@@ -1,0 +1,51 @@
+{
+    // Spousteni ve VS Code: vlevo Run and Debug (Ctrl+Shift+D), nahore vybrat konfiguraci
+    // a zelena sipka. Zastavuje se cervenym ctverecem.
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "1. Nahrát databázi (schema.sql)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/nastroje/nahrat_databazi.py",
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "2. Web (MySQL + Flask)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/nastroje/spustit_web.py",
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "3. Hra ASTRO STRIKE",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/game/main.py",
+            "cwd": "${workspaceFolder}/game",
+            "python": "${workspaceFolder}/venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "4. Testy",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "unittest",
+            "args": ["discover", "tests", "-v"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/venv/Scripts/python.exe",
+            "console": "integratedTerminal"
+        }
+    ],
+    "compounds": [
+        {
+            "name": "Web + hra",
+            "configurations": ["2. Web (MySQL + Flask)", "3. Hra ASTRO STRIKE"],
+            "stopAll": true
+        }
+    ]
+}

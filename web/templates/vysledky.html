@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% block title %}Výsledky{% endblock %}
+{% block content %}
+
+<h2>Výsledky</h2>
+
+{% if hry is none %}
+    <p class="chyba">Databáze neběží. Spusť MySQL v XAMPP.</p>
+{% else %}
+
+<form method="get">
+    <label for="hledat">Hledat pilota:</label>
+    <input type="text" id="hledat" name="hledat" value="{{ hledat }}">
+    <br><br>
+    <label for="min_vlna">Aspoň vlna:</label>
+    <select id="min_vlna" name="min_vlna">
+        {% for v in [1, 2, 3, 5, 10] %}
+            <option value="{{ v }}" {% if v == min_vlna %}selected{% endif %}>{{ v }}</option>
+        {% endfor %}
+    </select>
+    <button type="submit">Hledat</button>
+</form>
+
+<h3>Nejlepší hry</h3>
+{% if hry|length == 0 %}
+    <p>Nic nenalezeno.</p>
+{% else %}
+    <table>
+        <tr><th>Pořadí</th><th>Pilot</th><th>Skóre</th><th>Vlna</th><th>Čas</th><th>Sestřeleno</th><th>Datum</th></tr>
+        {% for hra in hry %}
+            <tr>
+                <td>{{ loop.index }}.</td>
+                <td>{{ hra[0] }}</td>
+                <td>{{ hra[1] }}</td>
+                <td>{{ hra[2] }}</td>
+                <td>{{ cas_text(hra[3]) }}</td>
+                <td>{{ hra[4] }}</td>
+                <td>{{ hra[5].strftime('%d. %m. %Y') }}</td>
+            </tr>
+        {% endfor %}
+    </table>
+{% endif %}
+
+<h3>Statistiky pilotů</h3>
+<table>
+    <tr><th>Pilot</th><th>Počet her</th><th>Nejlepší skóre</th><th>Průměrné skóre</th><th>Sestřeleno celkem</th></tr>
+    {% for s in statistiky %}
+        <tr><td>{{ s[0] }}</td><td>{{ s[1] }}</td><td>{{ s[2] }}</td><td>{{ s[3] }}</td><td>{{ s[4] }}</td></tr>
+    {% endfor %}
+</table>
+
+<h3>Odznaky</h3>
+<table>
+    <tr><th>Odznak</th><th>Popis</th><th>Počet pilotů</th></tr>
+    {% for o in odznaky %}
+        <tr><td>{{ o[0] }}</td><td>{{ o[1] }}</td><td>{{ o[2] }}</td></tr>
+    {% endfor %}
+</table>
+
+{% endif %}
+
+{% endblock %}

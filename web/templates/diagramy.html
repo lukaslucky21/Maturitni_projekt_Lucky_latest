@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Diagramy{% endblock %}
+{% block content %}
+
+<h2>Vývojové diagramy</h2>
+
+<h3>Herní smyčka</h3>
+<p>Každý snímek hra načte klávesy, posune loď, střely a nepřátele, vyhodnotí zásahy a vykreslí obrazovku.</p>
+<p><img src="{{ url_for('static', filename='img/diagram_smycka.svg') }}" alt="Vývojový diagram: Herní smyčka"></p>
+
+<h3>Pohyb formace nepřátel</h3>
+<p>Formace jde do strany. U okraje se otočí, zrychlí a klesne. Když doletí k hráči, hra končí.</p>
+<p><img src="{{ url_for('static', filename='img/diagram_formace.svg') }}" alt="Vývojový diagram: Pohyb formace nepřátel"></p>
+
+<h3>Uložení výsledku</h3>
+<p>Přihlášenému hráči se hra uloží do databáze. Hostovi nebo při výpadku databáze se uloží jen do souboru.</p>
+<p><img src="{{ url_for('static', filename='img/diagram_ulozeni.svg') }}" alt="Vývojový diagram: Uložení výsledku"></p>
+
+{% endblock %}

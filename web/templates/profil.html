@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}Profil{% endblock %}
+{% block content %}
+
+<h2>Profil pilota {{ session.get('prezdivka') }}</h2>
+
+{% if hry is none %}
+    <p class="chyba">Databáze neběží. Spusť MySQL v XAMPP.</p>
+{% else %}
+
+<h3>Statistiky</h3>
+{% if statistiky|length == 0 %}
+    <p>Zatím jsi nehrál. Spusť hru a přihlas se stejným účtem.</p>
+{% else %}
+    {% set s = statistiky[0] %}
+    <table>
+        <tr><th>Odehrané hry</th><th>Sestřeleno</th><th>Rekord</th><th>Nejvyšší vlna</th><th>Čas v kokpitu</th></tr>
+        <tr><td>{{ s[0] }}</td><td>{{ s[1] }}</td><td>{{ s[2] }}</td><td>{{ s[3] }}</td><td>{{ cas_text(s[4]) }}</td></tr>
+    </table>
+
+    <h3>Moje hry</h3>
+    <table>
+        <tr><th>Datum</th><th>Skóre</th><th>Vlna</th><th>Čas</th><th>Sestřeleno</th></tr>
+        {% for hra in hry %}
+            <tr>
+                <td>{{ hra[4].strftime('%d. %m. %Y %H:%M') }}</td>
+                <td>{{ hra[0] }}</td>
+                <td>{{ hra[1] }}</td>
+                <td>{{ cas_text(hra[2]) }}</td>
+                <td>{{ hra[3] }}</td>
+            </tr>
+        {% endfor %}
+    </table>
+{% endif %}
+
+<h3>Odznaky</h3>
+<table>
+    <tr><th>Odznak</th><th>Jak ho získat</th><th>Získáno</th></tr>
+    {% for o in odznaky %}
+        <tr>
+            <td>{% if o[2] %}<b>{{ o[0] }}</b>{% else %}{{ o[0] }}{% endif %}</td>
+            <td>{{ o[1] }}</td>
+            <td>{% if o[2] %}{{ o[2].strftime('%d. %m. %Y') }}{% else %}–{% endif %}</td>
+        </tr>
+    {% endfor %}
+</table>
+
+{% endif %}
+
+{% endblock %}
